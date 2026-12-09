@@ -4,6 +4,8 @@
 
 ## 𐙚 ABOUT ME
 
+<td><img src="https://tenor.com/view/dancing-dance-pochacco-dog-puppy-gif-11088094680972544010"></td>
+
 - ♡ any pronouns
 
 - 𑣲𝄞 I love music!
