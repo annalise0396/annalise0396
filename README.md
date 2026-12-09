@@ -1,4 +1,4 @@
-## Hi there 👋
+## hey! I'm annalise
 
 🧑‍💻 ABOUT ME
 
