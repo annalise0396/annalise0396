@@ -4,7 +4,7 @@
 
 ## 𐙚 ABOUT ME
 
-<td><img src="https://tenor.com/view/dancing-dance-pochacco-dog-puppy-gif-11088094680972544010"></td>
+<td><img src=<img width="200" height="200" alt="image"></td>
 
 - ♡ any pronouns
 
