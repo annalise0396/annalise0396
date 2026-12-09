@@ -2,7 +2,7 @@
 
 <td><img src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif"></td>
 
-𐙚 ABOUT ME
+## 𐙚 ABOUT ME
 
 - ♡ any pronouns
 
