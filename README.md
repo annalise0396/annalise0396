@@ -6,7 +6,7 @@
 
 <td><img src="https://media.tenor.com/meDTXXdESAoAAAAm/dancing-dance.webp"></td>
 
-- ♡ any pronouns
+- ♡ she/her pronouns
 
 - 𑣲𝄞 I love music!
 
